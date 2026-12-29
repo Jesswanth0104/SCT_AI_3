@@ -1,0 +1,23 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary files
+uploads/blank_test.png
+uploads/blurry_test.png
+*.tmp
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

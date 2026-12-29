@@ -1,0 +1,101 @@
+{
+    "invoice": {
+        "vendor_name": {
+            "value": "CLEANING SERVICES",
+            "confidence": 0.9,
+            "needs_review": false
+        },
+        "invoice_number": {
+            "value": "1000-15088",
+            "confidence": 0.95,
+            "needs_review": false
+        },
+        "invoice_date": {
+            "value": "2023-06-12",
+            "confidence": 0.95,
+            "needs_review": false
+        },
+        "customer_name": {
+            "value": "Client Name",
+            "confidence": 0.8,
+            "needs_review": false
+        },
+        "currency": {
+            "value": "USD",
+            "confidence": 0.9,
+            "needs_review": false
+        },
+        "line_items": [
+            {
+                "description": {
+                    "value": "Curtain Cleaning\nSuperior dry cleaning on-site",
+                    "confidence": 0.9,
+                    "needs_review": false
+                },
+                "quantity": 3.0,
+                "unit_price": 40.0,
+                "total": 120.0
+            },
+            {
+                "description": {
+                    "value": "Green Cleaning\nEco-friendly cleaning by using products that are non-toxic, biodegradable, and safe",
+                    "confidence": 0.9,
+                    "needs_review": false
+                },
+                "quantity": 2.0,
+                "unit_price": 50.0,
+                "total": 100.0
+            },
+            {
+                "description": {
+                    "value": "Pressure Washing\nJet washer to deliver a powerful water stream to remove dirt and clean surfaces",
+                    "confidence": 0.9,
+                    "needs_review": false
+                },
+                "quantity": 1.0,
+                "unit_price": 110.0,
+                "total": 110.0
+            },
+            {
+                "description": {
+                    "value": "Chimney Sweeping\nChimney sweeping to prevent soot build-up, which is a fire hazard",
+                    "confidence": 0.9,
+                    "needs_review": false
+                },
+                "quantity": 1.0,
+                "unit_price": 105.0,
+                "total": 105.0
+            },
+            {
+                "description": {
+                    "value": "Ceiling and Wall Cleaning\nRemoving dirt, oil, and other grime on walls and ceilings",
+                    "confidence": 0.9,
+                    "needs_review": false
+                },
+                "quantity": 8.0,
+                "unit_price": 35.0,
+                "total": 280.0
+            },
+            {
+                "description": {
+                    "value": "Sanitization Services\nUsing Hydrogen peroxide to wipe down surfaces that people touch on a regular basis",
+                    "confidence": 0.9,
+                    "needs_review": false
+                },
+                "quantity": 3.0,
+                "unit_price": 60.0,
+                "total": 180.0
+            }
+        ],
+        "subtotal": 895.0,
+        "tax_amount": 84.5,
+        "grand_total": 929.5
+    },
+    "validation": {
+        "schema_valid": true,
+        "low_confidence_fields": [],
+        "arithmetic_warning": true,
+        "calculated_total": 979.5,
+        "extracted_total": 929.5
+    }
+}
